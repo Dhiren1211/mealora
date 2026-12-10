@@ -51,4 +51,4 @@ lib/
 
 | Home | Detail | Favorites |
 |------|--------|-----------|
-| ![Home](screenshots/home.png) | ![Detail](screenshots/detail.png) | ![Favorites](screenshots/favorites.png) |
+| ![Home](assets/images/image.png) | ![Detail](assets/images/details.png) | ![Favorites](assets/images/fav.png) |
